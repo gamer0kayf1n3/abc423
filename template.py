@@ -1,0 +1,1 @@
+intp = int(input())
