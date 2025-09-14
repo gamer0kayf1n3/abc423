@@ -23,3 +23,16 @@ pr  =lambda x:stdout.write(str(x))
 
 mod=1000000007
 
+X,C=mul()
+withdraw = (X // 1000) * 1000  # Start with the largest multiple of 1000 <= X
+
+while withdraw > 0:
+    tax = C * (withdraw // 1000)
+    if tax + withdraw <= X:
+        break
+    withdraw -= 1000
+
+if withdraw < 1000:
+    withdraw = 0
+
+print(withdraw)
